@@ -1,1 +1,4 @@
-Welcome to the Projet-Info-S2 wiki!
+# Bienvenue sur le wiki de notre projet!
+
+Ce wiki détailleras toutes les fonctionnalités du site web.
+
